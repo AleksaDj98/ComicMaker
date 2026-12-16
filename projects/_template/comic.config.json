@@ -1,0 +1,17 @@
+{
+  "image_source": "manual",
+  "api": {
+    "provider": "openai",
+    "model": "gpt-image-1",
+    "env_key": "OPENAI_API_KEY",
+    "quality": "high",
+    "sizes": {"w": "1536x1024", "p": "1024x1536", "x": "1536x1024"}
+  },
+  "connector": {
+    "note": "Upiši naziv konektora/plugina koji zaista generiše slike (npr. puni ElevenLabs konektor, Creative Claw plugin) i cenu po slici koju je korisnik pročitao.",
+    "name": "",
+    "cost_per_image": null
+  },
+  "language": "sr-Cyrl",
+  "pages": 28
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.env
+*.key
+Thumbs.db
+
+# Slike se ne čuvaju u repou (privatnost, veličina). Čuvaju se lokalno.
+*.png
+*.jpg
+*.jpeg
+*.webp
+!.gitkeep

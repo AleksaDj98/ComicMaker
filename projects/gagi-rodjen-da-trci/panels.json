@@ -1,0 +1,549 @@
+{
+  "title": "Promptovi, Рођен да трчи (Gagi)",
+  "style": "Black and white comic book panel in the style of Hugo Pratt (Corto Maltese): hand-inked, bold black ink, large solid black areas, minimal line work in backgrounds, dry-brush texture. PURE black ink on white only: no gray wash, no gray gradients, no color, no text, no lettering, no speech bubbles, no captions, no panel frame, no paper border.",
+  "ratios": {
+    "w": "4:3 (landscape)",
+    "p": "3:4 (portrait)",
+    "x": "16:9 (wide)"
+  },
+  "characters": {
+    "G_office": {
+      "name": "Gagi",
+      "desc": "late 30s, short dark hair swept up, high forehead, thick dark eyebrows, short stubble beard with a little gray, strong jaw, prominent nose, large expressive dark eyes, medium sturdy build; wearing a light linen shirt with rolled-up sleeves",
+      "sheet": [
+        "kadrovi/L1- gagi.jpeg",
+        "slike/gagi-1.jpg"
+      ],
+      "photos": [
+        "slike/gagi-1.jpg"
+      ]
+    },
+    "G_night": {
+      "name": "Gagi",
+      "desc": "late 30s, short dark hair swept up, high forehead, thick dark eyebrows, short stubble beard with a little gray, strong jaw, prominent nose, large expressive dark eyes, medium sturdy build; wearing a light linen shirt with rolled-up sleeves under a denim jacket with two chest pockets, with a laptop bag on his shoulder and a folder",
+      "sheet": [
+        "kadrovi/L1- gagi.jpeg",
+        "slike/gagi-1.jpg"
+      ],
+      "photos": [
+        "slike/gagi-1.jpg"
+      ]
+    },
+    "C": {
+      "name": "Cane",
+      "desc": "in his 60s, short tousled gray-black hair, heavy dark eyebrows, firm jaw, calm serious expression, dark sunglasses, black t-shirt, blue denim jacket",
+      "sheet": [
+        "kadrovi/L2-Cane.jpeg",
+        "slike/Cane-1.jpg"
+      ],
+      "photos": [
+        "slike/Cane-1.jpg"
+      ]
+    },
+    "K": {
+      "name": "the sailor",
+      "desc": "tall, lean, long dark double-breasted coat, sailor cap, small earring, cigarette, stubble, dry weary look",
+      "sheet": [
+        "kadrovi/L3 — Corto Maltese-style mornar.jpeg"
+      ],
+      "photos": []
+    },
+    "B": {
+      "name": "the rock singer",
+      "desc": "in his 70s, short gray hair, strong forearms, jeans, white t-shirt, black bandana around the neck, kind eyes, working-class look",
+      "sheet": [
+        "kadrovi/L4 — Drumski pevač.jpeg"
+      ],
+      "photos": []
+    }
+  },
+  "locations": {},
+  "done": [
+    "T01-K1",
+    "T01-K2",
+    "T01-K3",
+    "T08-K1",
+    "T08-K2",
+    "T28"
+  ],
+  "panels": [
+    {
+      "id": "T02-K1",
+      "ratio": "w",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "CEX team office. A big whiteboard covered with user-journey diagrams, arrows, boxes and sticky notes. Gagi stands in front of it with three colleagues (a woman and two men) gathered around, all listening. Open space with desks in the background."
+    },
+    {
+      "id": "T02-K2",
+      "ratio": "w",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "Medium close-up of Gagi explaining confidently, one hand raised toward the whiteboard behind him, determined smile, colleagues' shoulders in the foreground."
+    },
+    {
+      "id": "T03-K1",
+      "ratio": "p",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "Gagi at his desk looking down at his phone, smiling. On the wall behind him a rock concert poster showing the silhouette of a singer with sunglasses and a microphone (no text on the poster)."
+    },
+    {
+      "id": "T03-K2",
+      "ratio": "w",
+      "chars": [],
+      "scene": "Close-up of a smartphone screen in a hand: a cluttered, confusing ticket app, rows of tiny boxes and buttons (no readable text), and a battery icon at 3 percent in the corner."
+    },
+    {
+      "id": "T04-K1",
+      "ratio": "w",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "Meeting room. Three executives in suits seen as dark silhouettes from behind at a long table. At the far end Gagi presents next to a screen showing a bar chart. A round analog wall clock is visible on the back wall showing exactly 6:30 (short hour hand halfway between 6 and 7, long minute hand pointing straight down at 6)."
+    },
+    {
+      "id": "T04-K2",
+      "ratio": "w",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "Close-up of Gagi's hand pointing at a chart with an upward arrow on a screen; his face is in half profile, focused."
+    },
+    {
+      "id": "T04-K3",
+      "ratio": "w",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "Close-up of Gagi's eyes glancing sideways toward a round analog wall clock showing 7:20 (hour hand just past 7, minute hand pointing at 4), still holding the presentation clicker, a bead of sweat on his temple."
+    },
+    {
+      "id": "T05-K1",
+      "ratio": "w",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "The same meeting room as the previous panel: exactly the same three executives in suits at the long table, seen from behind as dark silhouettes, now each with a hand raised or a finger pointing as they ask him questions, speech suggested only by small motion lines; Gagi stands at the far end tense with a forced smile next to the screen with the bar chart; the round wall clock is visible on the back wall."
+    },
+    {
+      "id": "T05-K2",
+      "ratio": "p",
+      "chars": [
+        "G_office"
+      ],
+      "scene": "Extreme close-up of Gagi's face, eyes wide, looking up at a round analog wall clock showing 7:55 (hour hand nearly at 8, minute hand pointing at 11), heavy shadows."
+    },
+    {
+      "id": "T06-K1",
+      "ratio": "p",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Gagi runs down an empty office corridor with his bag and folder, hair messy, motion lines, long perspective."
+    },
+    {
+      "id": "T06-K2",
+      "ratio": "w",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Gagi hammering an elevator call button with his finger, indicator light above the door, annoyed look."
+    },
+    {
+      "id": "T06-K3",
+      "ratio": "p",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "View from above down the middle of a spiral stairwell: tiny Gagi running down the stairs, dramatic geometry, black shadows."
+    },
+    {
+      "id": "T06-K4",
+      "ratio": "w",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Gagi bursts out of an office building door into a light night rain, streetlights, wet pavement reflecting light."
+    },
+    {
+      "id": "T07-K1",
+      "ratio": "w",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "A lonely bus stop at night in drizzle, Gagi alone under the shelter checking his phone, empty street, one streetlight."
+    },
+    {
+      "id": "T07-K2",
+      "ratio": "p",
+      "chars": [],
+      "scene": "Close-up of a smartphone screen in a hand: an app with a long vertical chain of seven small boxes connected by arrows (no readable text) and a battery icon at 3 percent."
+    },
+    {
+      "id": "T07-K3",
+      "ratio": "w",
+      "chars": [],
+      "scene": "Two bright headlights emerging from thick fog at the far end of an empty street at night, a bus shape only suggested."
+    },
+    {
+      "id": "T09-K1",
+      "ratio": "x",
+      "chars": [],
+      "scene": "Exterior wide shot: a city bus driving through fog on an empty night street, headlights cutting the mist, dark buildings on both sides."
+    },
+    {
+      "id": "T09-K2",
+      "ratio": "w",
+      "chars": [
+        "G_night",
+        "K"
+      ],
+      "scene": "Inside the night bus: Gagi gesturing enthusiastically while explaining something with both hands; the driver (the sailor in the cap) glances at him in the rear-view mirror with a faint, amused expression."
+    },
+    {
+      "id": "T10-K1",
+      "ratio": "w",
+      "chars": [],
+      "scene": "A bus stopped at a river bank at night, a striped road barrier blocking the way to a bridge in the distance, fog over the water."
+    },
+    {
+      "id": "T10-K2",
+      "ratio": "w",
+      "chars": [
+        "G_night",
+        "K"
+      ],
+      "scene": "The sailor stands at the open bus door looking at the river; Gagi behind him with his bag, bewildered. Night, fog, cold light."
+    },
+    {
+      "id": "T10-K3",
+      "ratio": "w",
+      "chars": [],
+      "scene": "A small wooden rowing boat tied to an old pier on the river at night, ripples, distant city lights."
+    },
+    {
+      "id": "T11-K1",
+      "ratio": "x",
+      "chars": [
+        "G_night",
+        "K"
+      ],
+      "scene": "Wide horizontal shot: a small boat on a wide dark river at night, two tiny figures in it (the sailor at the back, Gagi sitting in front), distant city lights along the horizon, lots of empty space."
+    },
+    {
+      "id": "T11-K2",
+      "ratio": "w",
+      "chars": [
+        "K"
+      ],
+      "scene": "The sailor at the back of the boat with an oar, cigarette in his mouth, strong profile, dark water behind him."
+    },
+    {
+      "id": "T12-K1",
+      "ratio": "w",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Gagi sitting in a boat, deep in thought. Above his head, drawn in loose ink doodles, floating dashed lines, arrows and small boxes like a user-flow diagram (no text) that wraps around the boat."
+    },
+    {
+      "id": "T12-K2",
+      "ratio": "w",
+      "chars": [
+        "K"
+      ],
+      "scene": "Close-up of the sailor's face in profile glancing sideways, wry look, smoke curling, river fog."
+    },
+    {
+      "id": "T13-K1",
+      "ratio": "x",
+      "chars": [],
+      "scene": "Silent wide shot: seagulls flying low over a dark river at night, a moon behind thin clouds, calm."
+    },
+    {
+      "id": "T13-K2",
+      "ratio": "w",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Gagi in the boat looking at his phone in the dark, the small glow of the screen lighting his face from below, battery icon at 2 percent."
+    },
+    {
+      "id": "T13-K3",
+      "ratio": "x",
+      "chars": [],
+      "scene": "The far shore of a river at night, a line of faint lights, empty embankment, fog."
+    },
+    {
+      "id": "T14-K1",
+      "ratio": "w",
+      "chars": [
+        "G_night",
+        "K"
+      ],
+      "scene": "The boat touches the shore; the sailor points along a dark path on the embankment with his hand, Gagi stepping out onto land."
+    },
+    {
+      "id": "T14-K2",
+      "ratio": "x",
+      "chars": [
+        "K"
+      ],
+      "scene": "The boat with the sailor in it drifting away into the fog, becoming a tiny dark silhouette on the water."
+    },
+    {
+      "id": "T15-K1",
+      "ratio": "x",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "A path along a river embankment at night, Gagi small in the frame walking fast, long shadows, far city lights."
+    },
+    {
+      "id": "T15-K2",
+      "ratio": "p",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Low-angle shot of Gagi running toward the viewer along an embankment, motion lines, determined face."
+    },
+    {
+      "id": "T16-K1",
+      "ratio": "x",
+      "chars": [
+        "B"
+      ],
+      "scene": "A 1960s Chevrolet parked at the roadside at night with its hood open, a streetlight above it; the rock singer bends over the engine with oil on his hands."
+    },
+    {
+      "id": "T16-K2",
+      "ratio": "w",
+      "chars": [
+        "B",
+        "G_night"
+      ],
+      "scene": "The rock singer looks up, smiling, wiping his hands on a rag; Gagi approaches from the right with his bag, startled. Roadside, night."
+    },
+    {
+      "id": "T17-K1",
+      "ratio": "w",
+      "chars": [
+        "B",
+        "G_night"
+      ],
+      "scene": "Gagi and the rock singer pushing the old Chevrolet from behind along the road at night, effort, comedy, Gagi in his shirt and jacket, the singer in jeans and t-shirt."
+    },
+    {
+      "id": "T17-K2",
+      "ratio": "p",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Close-up of Gagi straining to push, teeth gritted, sweat, eyebrows exaggerated, one shoe slipping."
+    },
+    {
+      "id": "T18-K1",
+      "ratio": "x",
+      "chars": [
+        "B",
+        "G_night"
+      ],
+      "scene": "The old Chevrolet speeding along an empty night road, headlights, trees rushing past, two people visible inside."
+    },
+    {
+      "id": "T18-K2",
+      "ratio": "w",
+      "chars": [
+        "B",
+        "G_night"
+      ],
+      "scene": "Inside the Chevrolet at night: the rock singer driving with one hand, Gagi in the passenger seat hugging his laptop bag, radio dial glowing."
+    },
+    {
+      "id": "T19-K1",
+      "ratio": "w",
+      "chars": [
+        "B"
+      ],
+      "scene": "Close-up of the rock singer's hand pointing at an old car dashboard with round dials, he is half smiling."
+    },
+    {
+      "id": "T19-K2",
+      "ratio": "w",
+      "chars": [
+        "B",
+        "G_night"
+      ],
+      "scene": "Inside the car: Gagi grinning widely with a thumbs-up, the rock singer laughing, both lit by the dashboard glow."
+    },
+    {
+      "id": "T20-K1",
+      "ratio": "w",
+      "chars": [
+        "B",
+        "G_night"
+      ],
+      "scene": "The Chevrolet stopped at the curb of a city street at night, Gagi stepping out of the passenger door, the rock singer leaning out the window."
+    },
+    {
+      "id": "T20-K2",
+      "ratio": "x",
+      "chars": [
+        "B"
+      ],
+      "scene": "The Chevrolet's two red taillights disappearing into a dark street at night, a small silhouette of the car, wet road."
+    },
+    {
+      "id": "T21-K1",
+      "ratio": "p",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Surreal night street, slightly distorted perspective: many people all walking in the same direction toward a glowing club entrance at the end of the street, Gagi among them running."
+    },
+    {
+      "id": "T21-K2",
+      "ratio": "w",
+      "chars": [],
+      "scene": "A stray dog running with a small paper ticket in its mouth along a night sidewalk, motion lines."
+    },
+    {
+      "id": "T21-K3",
+      "ratio": "w",
+      "chars": [],
+      "scene": "Seen from the street, the club entrance: a narrow brick-wall building front on a side street, a short flight of five concrete steps going down to a heavy dark steel door with a small round window, a plain rectangular neon sign mounted above the door (no readable text), a metal rope barrier, and a queue of people standing along the brick wall to the left. The heavy dark steel door with the small round window is slowly closing, leaving a narrowing strip of light spilling onto the five steps and pavement. No people at the door yet."
+    },
+    {
+      "id": "T22-K1",
+      "ratio": "w",
+      "chars": [],
+      "scene": "Close-up of a smartphone with a completely black screen and a tiny empty battery icon, held in a hand."
+    },
+    {
+      "id": "T22-K2",
+      "ratio": "x",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Gagi alone on a huge empty city street at night, tiny figure, vast black space, a siren glow far away."
+    },
+    {
+      "id": "T23-K1",
+      "ratio": "x",
+      "chars": [],
+      "scene": "Wide shot of the club entrance: a narrow brick-wall building front on a side street, a short flight of five concrete steps going down to a heavy dark steel door with a small round window, a plain rectangular neon sign mounted above the door (no readable text), a metal rope barrier, and a queue of people standing along the brick wall to the left. It is the same entrance as in the previous scene. The door is closed, the queue is waiting, and a single bouncer stands at the top of the steps in front of the door."
+    },
+    {
+      "id": "T23-K2",
+      "ratio": "w",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "At the same club entrance, which is a narrow brick-wall building front on a side street, a short flight of five concrete steps going down to a heavy dark steel door with a small round window, a plain rectangular neon sign mounted above the door (no readable text), a metal rope barrier, and a queue of people standing along the brick wall to the left. The big bald bouncer in a black jacket with a thick neck and crossed arms blocks the heavy dark steel door with the small round window; Gagi stands on the step in front of him, pleading with his hands open. The brick wall, the neon sign above the door and the queue to the left are visible behind them."
+    },
+    {
+      "id": "T24-K1",
+      "ratio": "w",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "In front of the same heavy dark steel door with the small round window and the neon sign above it, Gagi pulls printed presentation slides out of his folder and proudly shows the papers to the big bald bouncer in a black jacket with a thick neck and crossed arms."
+    },
+    {
+      "id": "T24-K2",
+      "ratio": "w",
+      "chars": [],
+      "scene": "Close-up of the face of the big bald bouncer in a black jacket with a thick neck and crossed arms (the same bouncer from the previous panel) looking at the sheets of paper, completely deadpan, one eyebrow raised; a piece of the heavy dark steel door is visible behind him."
+    },
+    {
+      "id": "T24-K3",
+      "ratio": "p",
+      "chars": [],
+      "scene": "Close-up of the serious face of the big bald bouncer in a black jacket with a thick neck and crossed arms (the same bouncer), heavy shadow, mouth in a flat line, brick wall behind him."
+    },
+    {
+      "id": "T25-K1",
+      "ratio": "w",
+      "chars": [],
+      "scene": "The same heavy dark steel door with the small round window vibrating with bass, sound lines radiating through it, light cracks around the edges, a piece of the brick wall and the neon sign above it."
+    },
+    {
+      "id": "T25-K2",
+      "ratio": "p",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "Gagi pressed against the same heavy dark steel door with the small round window, eyes closed, an almost happy face, listening to the music from outside; the brick wall and part of the neon sign are visible."
+    },
+    {
+      "id": "T26-K1",
+      "ratio": "x",
+      "chars": [],
+      "scene": "Inside a small rock club seen from the stage toward the back of the room: the crowd with raised hands, and at the far end an open door with a bright rectangle of light."
+    },
+    {
+      "id": "T26-K2",
+      "ratio": "p",
+      "chars": [
+        "C"
+      ],
+      "scene": "Close-up of the singer with dark sunglasses, calm serious face, stage light from the side, microphone in front of him."
+    },
+    {
+      "id": "T26-K3",
+      "ratio": "w",
+      "chars": [
+        "C"
+      ],
+      "scene": "The singer on stage extending one hand toward the door in a clear gesture of invitation, dramatic stage lights."
+    },
+    {
+      "id": "T27-K1",
+      "ratio": "w",
+      "chars": [
+        "C"
+      ],
+      "scene": "The singer leaning into the microphone, mouth open, intense, black background with light beams."
+    },
+    {
+      "id": "T27-K2",
+      "ratio": "w",
+      "chars": [],
+      "scene": "The same bouncer (the big bald bouncer in a black jacket with a thick neck and crossed arms) stepping aside from the heavy dark steel door with the small round window, with a surprised look, his arm moving away, a flood of light from the club pouring onto the five steps."
+    },
+    {
+      "id": "T27-K3",
+      "ratio": "x",
+      "chars": [
+        "G_night"
+      ],
+      "scene": "A crowd parting like a corridor, Gagi walking down the middle toward the stage with a growing smile, the stage lit in the distance."
+    },
+    {
+      "id": "COVER-FRONT",
+      "ratio": "p",
+      "chars": [
+        "G_night",
+        "K",
+        "B"
+      ],
+      "scene": "Front cover illustration: Gagi running toward the viewer along a night street of Belgrade with his laptop bag, a small silhouette of the sailor in the cap on a riverbank at the left, a 1960s Chevrolet at the right edge; strong diagonal composition with big black areas and an empty white strip at the top for a title (do not write any title)."
+    },
+    {
+      "id": "COVER-BACK",
+      "ratio": "p",
+      "chars": [],
+      "scene": "Back cover illustration: a small club door glowing at the end of a dark empty street at night, the singer's silhouette with microphone visible in the lit doorway, large empty black area at the top for text."
+    },
+    {
+      "id": "INNER-COVER",
+      "ratio": "p",
+      "chars": [],
+      "scene": "Inner cover: an ink-drawn flow diagram of dashed lines, arrows and small boxes forming a winding path that leads from an office building at the bottom left to a stage at the top right, with tiny icons of a bus, boat and car along the way. No text."
+    }
+  ]
+}

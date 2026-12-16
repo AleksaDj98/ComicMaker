@@ -1,0 +1,22 @@
+{
+  "title": "Promptovi (primer)",
+  "style": "Black and white comic book panel in the style of Hugo Pratt (Corto Maltese): hand-inked, bold black ink, large solid black areas, minimal line work in backgrounds, dry-brush texture. PURE black ink on white only: no gray wash, no gray gradients, no color, no text, no lettering, no speech bubbles, no captions, no panel frame, no paper border.",
+  "ratios": {"w": "4:3 (landscape)", "p": "3:4 (portrait)", "x": "16:9 (wide)"},
+  "characters": {
+    "HERO": {
+      "name": "Gagi",
+      "desc": "late 30s, short dark hair swept up, thick dark eyebrows, short stubble beard with a little gray, strong jaw, large expressive dark eyes; wearing a light linen shirt with rolled-up sleeves",
+      "sheet": ["kadrovi/L1-hero.jpeg"],
+      "photos": ["slike/hero-1.jpg"]
+    }
+  },
+  "locations": {
+    "club": "a narrow brick-wall building front on a side street, five concrete steps going down to a heavy dark steel door with a small round window, a plain neon sign above the door (no readable text)"
+  },
+  "done": [],
+  "panels": [
+    {"id": "T01-K1", "ratio": "x", "chars": [], "scene": "Wide establishing shot of the city at night viewed from above, one lit window in a tall building."},
+    {"id": "T02-K1", "ratio": "w", "chars": ["HERO"], "scene": "Hero at a whiteboard covered with diagrams, three colleagues listening."},
+    {"id": "T23-K1", "ratio": "x", "chars": [], "scene": "Wide shot of {club}, a queue along the wall and one bouncer at the top of the steps."}
+  ]
+}
